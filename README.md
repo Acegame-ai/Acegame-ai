@@ -18,7 +18,6 @@ I enjoy working across the stack, turning ideas into working products and explor
 
 - **RealOrCap** – AI-powered information verification platform.
 - **DeadZone** – Web application security scanning tool.
-- **ECO** – Environmental action-adventure game.
 - **Portfolio** – My software development portfolio.
 
 ### Find me online
