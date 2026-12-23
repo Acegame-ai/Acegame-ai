@@ -1,16 +1,28 @@
-## Hi there 👋
+# Abdulwahab Lawal
+### Software Engineer | Full-Stack Development | AI-Powered Applications
 
-<!--
-**Acegame-ai/Acegame-ai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build software products that solve practical problems, from AI-powered applications and web platforms to backend systems and interactive experiences.
 
-Here are some ideas to get you started:
+I enjoy working across the stack, turning ideas into working products and exploring how technology can improve existing processes.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Technologies
+
+- **Languages:** Python, JavaScript, TypeScript, C#
+- **Frontend:** React, HTML, CSS
+- **Backend:** Node.js, Express, FastAPI
+- **Databases:** Firebase, PostgreSQL, MongoDB
+- **Tools:** Git, GitHub, Postman
+- **Other:** Unity, Gemini API, PlayFab
+
+### Featured Projects
+
+- **RealOrCap** – AI-powered information verification platform.
+- **DeadZone** – Web application security scanning tool.
+- **ECO** – Environmental action-adventure game.
+- **Portfolio** – My software development portfolio.
+
+### Find me online
+
+- Portfolio: https://abdulwahablawal-00.web.app/
+- GitHub: https://github.com/Acegame-ai
+- LinkedIn: https://linkedin.com/in/abdulwahablawal001
